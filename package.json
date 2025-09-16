@@ -1,0 +1,20 @@
+{
+  "name": "datatablejax",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.2.0"
+  },
+  "dependencies": {
+    "datatables.net-bs4": "^2.2.2",
+    "datatables.net-responsive-bs4": "^3.0.3",
+    "jquery": "^3.7.1"
+  }
+}

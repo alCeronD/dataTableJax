@@ -1,0 +1,102 @@
+[
+  {
+    "NOMBRE": "Juan",
+    "APELLIDO": "Pérez",
+    "EDAD": 25
+  },
+  {
+    "NOMBRE": "María",
+    "APELLIDO": "Gómez",
+    "EDAD": 30
+  },
+  {
+    "NOMBRE": "Carlos",
+    "APELLIDO": "López",
+    "EDAD": 22
+  },
+  {
+    "NOMBRE": "Ana",
+    "APELLIDO": "Martínez",
+    "EDAD": 28
+  },
+  {
+    "NOMBRE": "Luis",
+    "APELLIDO": "Rodríguez",
+    "EDAD": 35
+  },
+  {
+    "NOMBRE": "Sofía",
+    "APELLIDO": "Hernández",
+    "EDAD": 27
+  },
+  {
+    "NOMBRE": "Pedro",
+    "APELLIDO": "Díaz",
+    "EDAD": 40
+  },
+  {
+    "NOMBRE": "Laura",
+    "APELLIDO": "Fernández",
+    "EDAD": 33
+  },
+  {
+    "NOMBRE": "Jorge",
+    "APELLIDO": "García",
+    "EDAD": 29
+  },
+  {
+    "NOMBRE": "Marta",
+    "APELLIDO": "Sánchez",
+    "EDAD": 31
+  },
+  {
+    "NOMBRE": "Diego",
+    "APELLIDO": "Ramírez",
+    "EDAD": 26
+  },
+  {
+    "NOMBRE": "Lucía",
+    "APELLIDO": "Torres",
+    "EDAD": 24
+  },
+  {
+    "NOMBRE": "Andrés",
+    "APELLIDO": "Flores",
+    "EDAD": 32
+  },
+  {
+    "NOMBRE": "Carmen",
+    "APELLIDO": "Vargas",
+    "EDAD": 38
+  },
+  {
+    "NOMBRE": "Fernando",
+    "APELLIDO": "Castro",
+    "EDAD": 36
+  },
+  {
+    "NOMBRE": "Isabel",
+    "APELLIDO": "Morales",
+    "EDAD": 23
+  },
+  {
+    "NOMBRE": "Ricardo",
+    "APELLIDO": "Ortega",
+    "EDAD": 34
+  },
+  {
+    "NOMBRE": "Patricia",
+    "APELLIDO": "Reyes",
+    "EDAD": 29
+  },
+  {
+    "NOMBRE": "Gabriel",
+    "APELLIDO": "Jiménez",
+    "EDAD": 27
+  },
+  {
+    "NOMBRE": "Elena",
+    "APELLIDO": "Ruiz",
+    "EDAD": 31
+  }
+]
